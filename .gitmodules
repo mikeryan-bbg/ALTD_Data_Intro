@@ -1,0 +1,3 @@
+[submodule "02 - Trino Data Access/bqnt-lib"]
+	path = 02 - Trino Data Access/bqnt-lib
+	url = https://github.com/secondmeasure/bqnt-lib.git
